@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — The Hartley Household Budget</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">H&amp;L</span>
+    <div>
+      <h1>Hearth &amp; Ledger</h1>
+      <p class="tagline">The Hartley household money, in one calm place</p>
+    </div>
+  </div>
+  <div class="month-switch" role="group" aria-label="Choose month">
+    <button id="prev-month" type="button" aria-label="Previous month">&larr;</button>
+    <span id="month-label">November 2026</span>
+    <button id="next-month" type="button" aria-label="Next month">&rarr;</button>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#/" data-nav="dashboard">Dashboard</a>
+  <a href="#/transactions" data-nav="transactions">Transactions</a>
+  <a href="#/budgets" data-nav="budgets">Budgets</a>
+  <a href="#/goals" data-nav="goals">Savings goals</a>
+  <a href="#/reports" data-nav="reports">Reports</a>
+</nav>
+
+<main id="view" tabindex="-1"></main>
+
+<footer>
+  <p>Hearth &amp; Ledger is a fictional demo household: Maya Hartley (nurse), Tom Hartley (teacher),
+  and kids June (9) and Ellis (6), 14 Willow Lane. Figures are the family's real plan for the month shown.
+  Data lives only in this browser (localStorage) — nothing leaves the page.</p>
+</footer>
+
+<script src="/data.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>
