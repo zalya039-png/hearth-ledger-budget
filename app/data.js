@@ -1,5 +1,10 @@
 // Hearth & Ledger — seed data for the Hartley household, November 2026.
 // Amounts are in US dollars. Negative amounts are money out, positive are money in.
+// Revision note: November is listed day by day, because that is the month the family is
+// living through and checking; October is kept as one settled total per category, which
+// is all the reports page needs for its month-on-month comparison. The figures below are
+// the demo household's real book — the dashboard, budgets and reports all compute from
+// these rows, so an edit here is an edit everywhere the site shows a number.
 window.HEARTH_SEED = {
   categories: [
     { id: "groceries",  name: "Groceries",        icon: "🛒", budget: 720 },
